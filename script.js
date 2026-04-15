@@ -4,7 +4,7 @@ if (isNaN(numero)) {
 alert("não é um número")
 
 } else {
-    if (numro %2 == 0) {
+    if (numero %2 == 0) {
         alert("Esse número é par")
         //if.coloquei uma condição
     } else {
