@@ -1,15 +1,13 @@
-let alturaMetros = Number(prompt("Escreva sua altura em metros"));
+let senhaCod = (prompt("Escreva sua senha"));
+let senhaConfir = (prompt("escreva sua senha novamente"));
 
 
+ {
 
-if(isNaN(alturaMetros)) {
-    alert("Não é um número")
-} else {
-
-    if(alturaMetros >= 1.40) {
-        alert("Você pode entrar no brinquedo");
+    if(senhaCod == senhaConfir) {
+        alert("Senha autorizada");
 
     } else {
-        alert("Você não pode entrar no brinquedo");
+        alert("Senha incorreta");
     }
 }
